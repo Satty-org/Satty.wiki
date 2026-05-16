@@ -8,4 +8,4 @@ Before 0.20.1, Satty tried to use a hack by temporary resizing itself to 80% scr
 
 ## There is a border in the screenshot in Satty (Hyprland)
 
-This is, apparently, related to Hyprland's window animation happening during selection, see (https://www.reddit.com/r/hyprland/comments/1eu3qdv/screenshot_captures_selection_outline_with_grim/) and [#500](https://github.com/Satty-org/Satty/issues/500). Satty does not add any borders.
+This is, apparently, related to Hyprland's window animation happening during selection, see (https://www.reddit.com/r/hyprland/comments/1eu3qdv/screenshot_captures_selection_outline_with_grim/), [#500](https://github.com/Satty-org/Satty/issues/500) and [#504](https://github.com/Satty-org/Satty/issues/504). Satty does not add any borders.
