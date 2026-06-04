@@ -1,0 +1,24 @@
+# Config
+
+# CSS (overrrides.css)
+
+## transparent window
+```css
+
+window {
+          background-color: transparent;
+}
+
+.inner_box {
+          background-color: transparent;
+}
+
+.outer_box {
+          background-color: transparent;
+}
+
+.toolbar {
+    color: @headerbar_fg_color;
+    background-color: #ddddddaa;
+}
+```
