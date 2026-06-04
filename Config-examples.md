@@ -2,7 +2,7 @@
 
 # CSS (overrrides.css)
 
-## transparent window
+## transparent window (requires 0.21.0)
 ```css
 
 window {
