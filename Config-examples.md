@@ -1,6 +1,6 @@
 # Config
 
-# CSS (overrrides.css)
+# CSS (overrides.css)
 
 ## transparent window (requires 0.21.0)
 ```css
