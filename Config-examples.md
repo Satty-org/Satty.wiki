@@ -12,7 +12,7 @@ If the inspector is not blocked by your system, open it by <kbd>Ctrl</kbd>+<kbd>
 GTK_DEBUG=interactive satty
 ```
 
-## Transparent window (requires 0.21.0)
+## Transparent window <sup>0.21.0</sup>
 
 Everything transparent except the screenshot:
 
