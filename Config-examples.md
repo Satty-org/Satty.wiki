@@ -34,3 +34,10 @@ window, .inner_box, .outer_box {
 }
 ```
 
+Define a minimum window size:
+```css
+.root {
+    min-width: 800px;
+    min-height: 600px;
+}
+```
