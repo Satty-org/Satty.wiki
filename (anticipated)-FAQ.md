@@ -9,3 +9,10 @@ Before 0.20.1, Satty tried to use a hack by temporary resizing itself to 80% scr
 ## There is a border in the screenshot in Satty (Hyprland)
 
 This is, apparently, related to Hyprland's window animation happening during selection, see (https://www.reddit.com/r/hyprland/comments/1eu3qdv/screenshot_captures_selection_outline_with_grim/), [#500](https://github.com/Satty-org/Satty/issues/500) and [#504](https://github.com/Satty-org/Satty/issues/504). Satty does not add any borders.
+
+## Weird bright toolbar with dark buttons post 0.21.0
+
+Satty is using adwaita vars in the [default css](https://github.com/Satty-org/Satty/tree/main/assets/default.css). The reason for this weird appearance is a dark gtk theme and unconfigured or light adwaita setting.
+
+Check with `gsettings get org.gnome.desktop.interface color-scheme` and set to `gsettings set org.gnome.desktop.interface color-scheme
+'prefer-dark'` or override `.toolbar` in `$XDG_CONFIG_DIR/satty/overrides.css`. See [#551](https://github.com/Satty-org/Satty/issues/551) and [#620](https://github.com/Satty-org/Satty/issues/620)
