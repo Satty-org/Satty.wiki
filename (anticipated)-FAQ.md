@@ -1,3 +1,11 @@
+## Can we OCR from images?
+
+This seems wasteful to implement here, it's possible to use OCR tools on DE/compositor level. Sway example:
+
+```
+bindsym $mod+$alt+r exec grim -g "$(slurp -d)" -t png - | tesseract - - | wl-copy && notify-send -i dialog-information -u low -t 5999 "ocr" "Copied ocr result to clipboard (if any)"
+```
+
 ## Image copied to clipboard does not persist after Satty closes
 
 Wayland does not intend for clipboard content to survive their owning applications. `wl-copy` solves this by leaving an active process. With some Satty workflows, e.g. when using `--early-exit`, losing copied images after application exits may be impractical. In that case, we'd recommend to use `--copy-command wl-copy`. The default config leaves this empty and makes Satty use gtk clipboard which has the afforementioned issue.
