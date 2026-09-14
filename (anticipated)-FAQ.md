@@ -6,7 +6,7 @@ This seems wasteful to implement here, it's possible to use OCR tools on DE/comp
 bindsym $mod+$alt+r exec grim -g "$(slurp -d)" -t png - | tesseract - - | wl-copy && notify-send -i dialog-information -u low -t 5999 "ocr" "Copied ocr result to clipboard (if any)"
 ```
 
-## I cannot enter accented characters/composed characters/characters from dead keys
+## I cannot enter accented characters/composed characters/characters from dead keys on Wayland
 
 See [#531](https://github.com/Satty-org/Satty/issues/531). GTK changed to leave handling of dead keys and compose to the compositor on Wayland, but not all compositors handle this. As a workaround, you can use the environment variable `GTK_IM_MODULE=simple`.
 
