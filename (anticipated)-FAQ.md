@@ -10,6 +10,8 @@ bindsym $mod+$alt+r exec grim -g "$(slurp -d)" -t png - | tesseract - - | wl-cop
 
 See [#531](https://github.com/Satty-org/Satty/issues/531). GTK changed to leave handling of dead keys and compose to the compositor on Wayland, but not all compositors handle this. As a workaround, you can use the environment variable `GTK_IM_MODULE=simple`.
 
+Alternatively, you can try to use ibus via `ibus-setup`, it contains further instructions.
+
 ## Image copied to clipboard does not persist after Satty closes
 
 Wayland does not intend for clipboard content to survive their owning applications. `wl-copy` solves this by leaving an active process. With some Satty workflows, e.g. when using `--early-exit`, losing copied images after application exits may be impractical. In that case, we'd recommend to use `--copy-command wl-copy`. The default config leaves this empty and makes Satty use gtk clipboard which has the afforementioned issue.
