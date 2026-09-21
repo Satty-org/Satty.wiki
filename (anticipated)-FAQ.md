@@ -32,6 +32,10 @@ If this affects you, try starting with `VK_LOADER_DRIVERS_DISABLE=nvidia_icd.jso
 
 Before 0.20.1, Satty tried to use a hack by temporary resizing itself to 80% screen size to achieve floating state. Due to implementation of explicit resizing options with PR #302, automatically applying this hack did no longer fit. It's possible to use `--floating-hack` to achieve pre-0.20.1 behaviour. We'd recommend to use a window rule within the compositor instead, because it is, after all, a hack.
 
+## Satty uses Vulkan, I thought you said it uses GL
+
+Our custom femtovg area GTK widget utilizes GL. But GTK itself defaults to using Vulkan unless `GSK_RENDERER` and/or `GDK_DISABLE=vulkan` says otherwise.
+
 ## There is a border in the screenshot in Satty (Hyprland)
 
 This is, apparently, related to Hyprland's window animation happening during selection, see (https://www.reddit.com/r/hyprland/comments/1eu3qdv/screenshot_captures_selection_outline_with_grim/), [#500](https://github.com/Satty-org/Satty/issues/500) and [#504](https://github.com/Satty-org/Satty/issues/504). Satty does not add any borders.
