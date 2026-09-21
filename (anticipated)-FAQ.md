@@ -20,6 +20,14 @@ Wayland does not intend for clipboard content to survive their owning applicatio
 
 See [#248](https://github.com/Satty-org/Satty/issues/248), there is one, but it is a slightly hidden.
 
+## NVidia dGPU wakes up from suspend when starting Satty
+
+This can result in considerably slower program start. The reason is a known issue in the NVidia driver: https://forums.developer.nvidia.com/t/550-67-nvidia-vulkan-icd-wakes-up-dgpu-on-initialization-and-exit/288095/15
+
+In a nutshell, this happens when apps use Vulkan and discover Vulkan devices. The NVidia driver can currently not report the GPU's capabilities without waking it up. This was also discussed here: https://gitlab.gnome.org/GNOME/gtk/-/work_items/6689
+
+If this affects you, try starting with `VK_LOADER_DRIVERS_DISABLE=nvidia_icd.json`.
+
 ## The window no longer floats after upgrading Satty to 0.20.1
 
 Before 0.20.1, Satty tried to use a hack by temporary resizing itself to 80% screen size to achieve floating state. Due to implementation of explicit resizing options with PR #302, automatically applying this hack did no longer fit. It's possible to use `--floating-hack` to achieve pre-0.20.1 behaviour. We'd recommend to use a window rule within the compositor instead, because it is, after all, a hack.
