@@ -28,6 +28,8 @@ In a nutshell, this happens when apps use Vulkan and discover Vulkan devices. Th
 
 If this affects you, try starting with `VK_LOADER_DRIVERS_DISABLE=nvidia_icd.json`.
 
+However, if the dGPU doesn't sleep, this is not going to save time.
+
 ## The window no longer floats after upgrading Satty to 0.20.1
 
 Before 0.20.1, Satty tried to use a hack by temporary resizing itself to 80% screen size to achieve floating state. Due to implementation of explicit resizing options with PR #302, automatically applying this hack did no longer fit. It's possible to use `--floating-hack` to achieve pre-0.20.1 behaviour. We'd recommend to use a window rule within the compositor instead, because it is, after all, a hack.
@@ -35,6 +37,10 @@ Before 0.20.1, Satty tried to use a hack by temporary resizing itself to 80% scr
 ## Satty uses Vulkan, I thought you said it uses GL
 
 Our custom femtovg area GTK widget utilizes GL. But GTK itself defaults to using Vulkan unless `GSK_RENDERER` and/or `GDK_DISABLE=vulkan` says otherwise.
+
+## Satty's start is slow
+
+See above if you got an NVidia dGPU in a laptop. Other than that, it might be worth starting satty with `--profile-startup`. Beyond that, it can be useful to record `strace -f -tt -T`, to see if anything sticks out.
 
 ## There is a border in the screenshot in Satty (Hyprland)
 
