@@ -28,7 +28,7 @@ In a nutshell, this happens when apps use Vulkan and discover Vulkan devices. Th
 
 If this affects you, try starting with `VK_LOADER_DRIVERS_DISABLE=nvidia_icd.json`.
 
-However, if the dGPU doesn't sleep, this is not going to save time.
+However, if the dGPU doesn't sleep, this is not going to save time. Depending on how the laptop is built, or rather, which ports are wired into which GPU, using an external screen may prevent sleep of the dGPU altogether.
 
 ## The window no longer floats after upgrading Satty to 0.20.1
 
