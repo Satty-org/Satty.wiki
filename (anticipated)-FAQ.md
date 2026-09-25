@@ -1,6 +1,6 @@
 ## Can we OCR from images?
 
-This seems wasteful to implement here, it's possible to use OCR tools on DE/compositor level. Sway example:
+This seems wasteful to implement here, it's possible to use OCR tools on DE/compositor level. That way, you're not limited to screenshots. Sway example:
 
 ```
 bindsym $mod+$alt+r exec grim -g "$(slurp -d)" -t png - | tesseract - - | wl-copy && notify-send -i dialog-information -u low -t 5999 "ocr" "Copied ocr result to clipboard (if any)"
