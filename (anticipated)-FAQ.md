@@ -42,7 +42,7 @@ Our custom femtovg area GTK widget utilizes GL. But GTK itself defaults to using
 
 - `--profile-startup` can measure time, anything up to just south of a second is relatively normal and due to image and GTK initialization.
 - Some time can be shaved off by using ppm over png, because ppm is uncompressed.
-- Also, [see above if you got an NVidia dGPU](https://github.com/Satty-org/Satty/wiki/%28anticipated%29-FAQ/_edit#nvidia-dgpu-wakes-up-from-suspend-when-starting-satty) in a laptop.
+- Also, [see above if you got an NVidia dGPU](https://github.com/Satty-org/Satty/wiki/(anticipated)-FAQ#nvidia-dgpu-wakes-up-from-suspend-when-starting-satty) in a laptop.
 - Beyond that, it can be useful to record `strace -f -tt -T`, to see if anything sticks out.
 
 ## There is a border in the screenshot in Satty (Hyprland)
