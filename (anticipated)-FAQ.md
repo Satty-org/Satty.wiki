@@ -55,3 +55,11 @@ Satty is using adwaita vars in the [default css](https://github.com/Satty-org/Sa
 
 Check with `gsettings get org.gnome.desktop.interface color-scheme` and set to `gsettings set org.gnome.desktop.interface color-scheme
 'prefer-dark'` or override `.toolbar` in `$XDG_CONFIG_DIR/satty/overrides.css`. See [#551](https://github.com/Satty-org/Satty/issues/551) and [#620](https://github.com/Satty-org/Satty/issues/620)
+
+## Rotate and convert photo with EXIF rotation information
+
+See #705.
+
+```shell
+magick photo.jpg -auto-orient -define png:compression-level=1 png:- | satty -f -
+```
