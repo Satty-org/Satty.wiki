@@ -58,8 +58,14 @@ Check with `gsettings get org.gnome.desktop.interface color-scheme` and set to `
 
 ## Rotate and convert photo with EXIF rotation information
 
-See #705.
+See [#705](https://github.com/Satty-org/Satty/issues/705).
 
 ```shell
 magick photo.jpg -auto-orient -define png:compression-level=1 png:- | satty -f -
+# explicit rotate by 90°
+magick photo.jpg -rotate 90 -define png:compression-level=1 png:- | satty -f -
+# image mirroring
+magick photo.jpg -flop -define png:compression-level=1 png:- | satty -f -
+magick photo.jpg -flip -define png:compression-level=1 png:- | satty -f -
+
 ```
